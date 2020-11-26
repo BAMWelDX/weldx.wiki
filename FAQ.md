@@ -9,3 +9,5 @@ As described in [this Stack Overflow answer](https://stackoverflow.com/a/4777439
 ~~~
 jupyter nbconvert --clear-output --inplace my_notebook.ipynb
 ~~~
+
+Or within JupyterLab select from the top menu: `Kernel -> Restart Kernel and Clear All Outputs`
