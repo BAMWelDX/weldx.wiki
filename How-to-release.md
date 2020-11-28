@@ -16,9 +16,17 @@ How to create Releases
 - package should now be available on the conda channel
 
 ## pypi release
+https://packaging.python.org/tutorials/packaging-projects/
 ### build package
-- tbd
+```
+python setup.py sdist bdist_wheel
+```
 ### release on test.pypi.org
-- tbd
+```
+python -m twine upload --repository testpypi dist/*
+```
+Check the release
 ### release on pypi.org
-- tbd
+```
+python -m twine upload --repository pypi dist/*
+```
