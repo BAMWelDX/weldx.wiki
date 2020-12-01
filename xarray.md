@@ -2,6 +2,7 @@
 
 ## units / quantities
 ### baseline
+- start [here](http://xarray.pydata.org/en/stable/duckarrays.html) to see supported [duck array](http://xarray.pydata.org/en/stable/terminology.html#term-duck-array) methods
 - as of now, using `pint.Quantity` as data for `xr.DataArray` seems to be supported for most use-cases.
 - `pint.Quantity` is **not** supported in xarray coordinates. Units will get stripped (with the usual pint warning) !
 
