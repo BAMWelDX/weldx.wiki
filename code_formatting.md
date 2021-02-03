@@ -4,7 +4,8 @@
 `black` is used for code formatting of Python files
 
 ## Markdown
-Markdown files are formatted using PyCharm default Markdown presets
+Markdown files are formatted using PyCharm default Markdown presets (run with `CTRL+ALT+L`)
+
 `File`->`settings`->`editor`->`Code Style`->`Markdown`
 ```
 [{*.markdown,*.md}]
@@ -22,7 +23,8 @@ ij_markdown_min_lines_between_paragraphs = 1
 ```
 
 ## YAML
-`YAML` files such as ASDF schemas are auto formatted with slight changes to the default PyCharm settings:
+`YAML` files such as ASDF schemas are auto formatted with slight changes to the default PyCharm settings (run with `CTRL+ALT+L`)
+
 `File`->`settings`->`editor`->`Code Style`->`YAML`
 ```
 [{*.asdf,*.yaml,*.yml}]
