@@ -63,3 +63,11 @@ When importing the `weldx` package two things happen:
   All changes and modifications to the unit system are based and stored in this Registry (example: enabling use of `"%"` for units).
 - Based on the above `UnitRegistry` the `Q_` object gets created.
   This should be the default method when creating new quantities throughout `weldx`.
+
+## Useful functions
+
+**Check equal dimensionality**
+~~~
+from weldx.constants import WELDX_UNIT_REGISTRY as ureg
+ureg.is_compatible_with("m*s","inch*min")
+~~~
